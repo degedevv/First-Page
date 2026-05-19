@@ -1,0 +1,90 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F6FC;
+    text-align: center;
+}
+
+h1 {
+    color: #6667FF;
+}
+
+.container{
+    font-size: x-large;
+    max-width:650px;
+}
+
+.container p {
+    font-family: Courier;
+}
+
+.nome {
+    text-decoration: underline;
+}
+
+.oi {
+    color:#5D6532;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 70%;
+    margin: 20px;
+}
+
+.logo{
+    font-size: 17px;
+}
+
+main {
+    margin: 50px;
+}
+
+nav a {
+    margin-right: 40px;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    display: flex;
+    gap: 150px;
+    align-items: center;
+}
+
+img {
+    max-width:750px;
+    width: 100%;
+    height: auto;
+
+}
+
+.sobre h2 {
+    text-align: center;
+}
+
+.sobre-header {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.container h2 {
+    color: #6667FF;
+    text-decoration: underline;
+}
